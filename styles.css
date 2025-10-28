@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    overflow: hidden;
+    font-family: 'Courier New', monospace;
+}
+
+canvas {
+    display: block;
+    image-rendering: pixelated;
+}
+
+.controls {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #fff;
+    z-index: 10;
+    text-shadow: 0 0 10px #fff;
+    font-size: 12px;
+    user-select: none;
+}
+
+.title {
+    font-size: 18px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
